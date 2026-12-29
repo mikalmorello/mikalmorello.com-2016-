@@ -10,7 +10,7 @@
     <div class="container-card card-list pull-top">
       <div class="column1 offset-third">
         <div class="card" ng-repeat="project in projects | limitTo:2:0">
-          <a href="/projects/{{project.title}}">
+          <a href="projects/{{project.title}}">
             <div class="card-header" ng-style="{'background-image': 'url('+ project.thumbnail +')'}"></div>
             <div class="card-body">
               <h2>{{project.projecttitle}}</h2>
@@ -22,7 +22,7 @@
       </div>
       <div class="column2">
         <div class="card" ng-repeat="project in projects | limitTo:3:2">
-          <a href="/projects/{{project.title}}">
+          <a href="projects/{{project.title}}">
             <div class="card-header" ng-style="{'background-image': 'url('+ project.thumbnail +')'}"></div>
             <div class="card-body">
               <h2>{{project.projecttitle}}</h2>
@@ -34,7 +34,7 @@
       </div>
       <div class="column3 offset-half">
         <div class="card" ng-repeat="project in projects | limitTo:3:5">
-          <a href="/projects/{{project.title}}">
+          <a href="projects/{{project.title}}">
             <div class="card-header" ng-style="{'background-image': 'url('+ project.thumbnail +')'}"></div>
             <div class="card-body">
               <h2>{{project.projecttitle}}</h2>
